@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Club Sportif — Accueil</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+   <link rel="stylesheet" href="style.css">
+  <style>
+   /* Styles personnalisés */
+    :root{
+      --brand:#0d6efd;
+      --muted:#6c757d;
+    }
+    body{font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;}
+    header.sticky-top{backdrop-filter: blur(6px); background-color: rgba(255,255,255,0.85);}
+    .hero{background: linear-gradient(90deg, rgba(13,110,253,0.08), rgba(13,110,253,0.02)); padding:6rem 0;}
+    .nav-link{font-weight:500}
+    .section-title{font-size:1.5rem; font-weight:700}
+    .athlete-card img{object-fit:cover; height:200px}
+    .video-thumb{aspect-ratio:16/9; object-fit:cover}
+     footer {
+      background-color: #0d6efd;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+    @media (max-width:576px){
+      .hero{padding:3.5rem 0}
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER / NAVBAR -->
+<header class="sticky-top shadow-sm">
+   
+    <div class="ht">
+      <img src="backyard logo.jpg" alt=""  class="rounded-circle" width="70px" height="70px">
+      <span class="fw-bold">🏃 Backyard Ultra Abidjan 🏃</span>
+     </div> 
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+  <nav class="navbar navbar-expand-lg navbar-light container">
+    <a href="index.html">Accueil</a>
+    <a href="actualite.html">Actualités</a>
+    <a href="competiton.html">Compétitions</a>
+    <a href="athléte.html">Athlètes/Equipes</a>
+    <a href="resultat.html">Résultats/Classements</a>
+    <a href="video.html">Vidéo</a>
+    <a href="calendrier.html">Calendrier</a>
+    <a href="contact.html">Contact/ A propos</a>
+  </nav>
+</header>
+
+<!-- HERO / ACCUEIL -->
+<section id="accueil" class="hero">
+  <div class="container">
+    <div class="row align-items-center">
+     <div class="photo">
+        <img src="2d8a5af5-74cb-4401-a75d-7e4788d02a1b.jpg" alt="" width="400px" height="300px">
+        <img src="d22e8961-2475-4042-af97-1299fb267251.jpg" alt="sport" class="img-fluid rounded shadow-sm" width="400px" height="300px">
+        <img src="2acece4a-47b4-4dd3-bd65-f9241f971d64.jpg" alt="" width="400px" height="300px">
+      </div>
+      <div class="col-lg-7">
+        <h1 class="display-5">Bienvenue au BACKYARD ULTRA ABIDJAN</h1>
+        <p class="lead text-muted">Les dernières actualités, compétitions et performances de nos athlètes. Rejoignez-nous et suivez l'action.</p>
+        <div class="d-flex gap-2 mt-3">
+          <a href="competiton.html" class="btn btn-primary">Voir les compétitions</a>
+          <a href="contact.html" class="btn btn-outline-secondary">Nous contacter</a>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- ACTUALITÉS -->
+<!-- <section id="actualites" class="py-5">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h2 class="section-title">Actualités</h2>
+      <a href="#" class="small text-decoration-none">Voir tout</a>
+    </div>
+    <div class="row g-3">
+      <article class="col-md-6 col-lg-4">
+        <div class="card h-100">
+          <img src="https://via.placeholder.com/800x450" class="card-img-top" alt="actu1">
+          <div class="card-body">
+            <h5 class="card-title">Titre d'actualité 1</h5>
+            <p class="card-text text-muted">Brève description de l'évènement. Date: 15 juin 2025</p>
+            <a href="#" class="stretched-link">Lire la suite</a>
+          </div>
+        </div>
+      </article>
+      <article class="col-md-6 col-lg-4">
+        <div class="card h-100">
+          <img src="https://via.placeholder.com/800x450" class="card-img-top" alt="actu2">
+          <div class="card-body">
+            <h5 class="card-title">Titre d'actualité 2</h5>
+            <p class="card-text text-muted">Annonce d'une compétition locale. Date: 02 juillet 2025</p>
+            <a href="#" class="stretched-link">Lire la suite</a>
+          </div>
+        </div>
+      </article>
+      <article class="col-md-6 col-lg-4">
+        <div class="card h-100">
+          <img src="https://via.placeholder.com/800x450" class="card-img-top" alt="actu3">
+          <div class="card-body">
+            <h5 class="card-title">Titre d'actualité 3</h5>
+            <p class="card-text text-muted">Nouveaux records pour nos athlètes. Date: 20 juillet 2025</p>
+            <a href="#" class="stretched-link">Lire la suite</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section> -->
+
+<!-- COMPÉTITIONS -->
+<!-- <section id="competitions" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="section-title mb-4">Compétitions</h2>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Championnat régional 2025</h5>
+            <p class="text-muted">Lieu: Stade Municipal — Date: 12 août 2025</p>
+            <p>Résumé rapide de la compétition, catégories et modalités d'inscription.</p>
+            <a href="#calendrier" class="btn btn-sm btn-primary">Voir au calendrier</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Rencontre amicale interclubs</h5>
+            <p class="text-muted">Lieu: Centre Sportif — Date: 26 septembre 2025</p>
+            <p>Informations sur les équipes participantes et résultats attendus.</p>
+            <a href="#resultats" class="btn btn-sm btn-outline-primary">Voir résultats</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+<!-- ATHLÈTES -->
+<section id="athletes" class="py-5">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h2 class="section-title">Athlètes</h2>
+      <a href="#" class="small text-decoration-none">Tous les athlètes</a>
+    </div>
+    <div class="row g-3">
+      <!-- Exemple de carte d'athlète -->
+      <!-- <div class="col-sm-6 col-md-4">
+        <div class="card athlete-card h-100">
+          <img src="https://via.placeholder.com/600x400" class="card-img-top" alt="athlete1">
+          <div class="card-body">
+            <h5 class="card-title">Marie Kouassi</h5>
+            <p class="text-muted mb-1">Discipline: 100m</p>
+            <p class="mb-0">Palmarès: Médaille d'or - Championnat national 2024</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <div class="card athlete-card h-100">
+          <img src="https://via.placeholder.com/600x400" class="card-img-top" alt="athlete2">
+          <div class="card-body">
+            <h5 class="card-title">Issa Traoré</h5>
+            <p class="text-muted mb-1">Discipline: Saut en longueur</p>
+            <p class="mb-0">Palmarès: Record régional 7.85m</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <div class="card athlete-card h-100">
+          <img src="https://via.placeholder.com/600x400" class="card-img-top" alt="athlete3">
+          <div class="card-body">
+            <h5 class="card-title">Aïssata Diabaté</h5>
+            <p class="text-muted mb-1">Discipline: Lancer de javelot</p>
+            <p class="mb-0">Palmarès: 2ème - Coupe d'Afrique 2024</p>
+          </div>
+        </div>
+      </div> -->
+    <!-- </div>
+  </div>
+</section> -->
+
+<!-- RÉSULTATS -->
+<!-- <section id="resultats" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="section-title mb-4">Résultats</h2>
+    <div class="table-responsive">
+      <table class="table table-striped table-hover">
+        <thead class="table-primary">
+          <tr>
+            <th>Date</th>
+            <th>Évènement</th>
+            <th>Discipline</th>
+            <th>Athlète</th>
+            <th>Résultat</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>12/08/2025</td>
+            <td>Championnat régional</td>
+            <td>100m</td>
+            <td>Marie Kouassi</td>
+            <td>11.32s</td>
+          </tr>
+          <tr>
+            <td>12/08/2025</td>
+            <td>Championnat régional</td>
+            <td>Saut en longueur</td>
+            <td>Issa Traoré</td>
+            <td>7.85m</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section> -->
+
+<!-- VIDÉOS -->
+<!-- <section id="videos" class="py-5">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h2 class="section-title">Vidéos</h2>
+      <a href="#" class="small text-decoration-none">Galerie vidéo</a>
+    </div>
+    <div class="row g-3">
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100">
+          <div class="ratio ratio-16x9">
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video" allowfullscreen></iframe>
+          </div>
+          <div class="card-body">
+            <h6 class="card-title mb-1">Résumé: Championnat régional</h6>
+            <p class="small text-muted mb-0">2:34 — 12 août 2025</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100">
+          <img src="https://via.placeholder.com/800x450" class="card-img-top video-thumb" alt="vid2">
+          <div class="card-body">
+            <h6 class="card-title mb-1">Interview: Coach</h6>
+            <p class="small text-muted mb-0">3:12 — 05 juillet 2025</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section> -->
+
+<!-- CALENDRIER -->
+<!-- <section id="calendrier" class="py-5 bg-white">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h2 class="section-title">Calendrier</h2>
+      <a href="#" class="small text-decoration-none">Télécharger le calendrier</a>
+    </div>
+    <div class="row">
+      <div class="col-lg-8">
+        <div class="card p-3">
+          <h5>Prochains événements</h5>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item d-flex justify-content-between align-items-center">Championnat régional — 12 août 2025 <span class="badge bg-primary">Inscription</span></li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">Rencontre interclubs — 26 septembre 2025 <span class="badge bg-secondary">Infos</span></li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">Stage jeunes — 10 octobre 2025 <span class="badge bg-success">Ouvert</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="card p-3">
+          <h6 class="mb-3">Mini calendrier</h6>
+          <table class="table table-sm mb-0">
+            <thead>
+              <tr><th>Jour</th><th>Évènement</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>12/08</td><td>Championat</td></tr>
+              <tr><td>26/09</td><td>Interclubs</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+<!-- CONTACT / A PROPOS -->
+<!-- <section id="contact" class="py-5 bg-light">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <h2 class="section-title">Contact / À propos</h2>
+        <p class="text-muted">Le Club Sportif est dédié au développement des talents locaux. Contactez-nous pour rejoindre l'équipe ou pour toute question.</p>
+        <ul class="list-unstyled">
+          <li><strong>Adresse:</strong> Stade Municipal, Ville</li>
+          <li><strong>Téléphone:</strong> +225 01 23 45 67</li>
+          <li><strong>Email:</strong> contact@clubsportif.example</li>
+        </ul>
+      </div>
+      <div class="col-lg-6">
+        <form class="card p-3" id="contactForm" novalidate>
+          <div class="mb-3">
+            <label for="name" class="form-label">Nom</label>
+            <input type="text" class="form-control" id="name" required>
+            <div class="invalid-feedback">Veuillez entrer votre nom.</div>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" required>
+            <div class="invalid-feedback">Veuillez entrer un email valide.</div>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" rows="4" required></textarea>
+            <div class="invalid-feedback">Veuillez écrire un message.</div>
+          </div>
+          <button class="btn btn-primary" type="submit">Envoyer</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+<!-- FOOTER -->
+<footer>
+  <div class="container d-flex justify-content-between align-items-center">
+    <div>&copy; <span id="year"></span> Backyard Ultra</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Année actuelle
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Smooth scroll for internal links
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click', function(e){
+      const target = document.querySelector(this.getAttribute('href'));
+      if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth', block:'start'}); }
+    });
+  });
+
+  // Form validation bootstrap
+  (function () {
+    'use strict'
+    const forms = document.querySelectorAll('#contactForm')
+    Array.from(forms).forEach(function (form) {
+      form.addEventListener('submit', function (event) {
+        if (!form.checkValidity()) {
+          event.preventDefault()
+          event.stopPropagation()
+        } else {
+          event.preventDefault();
+          // Simuler l'envoi — remplacer par fetch() vers backend réel
+          alert('Merci — votre message a été envoyé (simulation).');
+          form.reset();
+        }
+        form.classList.add('was-validated')
+      }, false)
+    })
+  })();
+</script>
+</body>
+</html>

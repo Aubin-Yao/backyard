@@ -1,0 +1,87 @@
+/* === HEADER STYLING === */
+header {
+  background: #ffffff;
+  border-bottom: 2px solid #f0f0f0;
+  z-index: 1030; /* reste au-dessus du contenu */
+  display: flex;
+  align-items: center;
+  padding: 10px;
+
+}
+
+.navbar {
+  display: flex;
+  align-items:center;
+  justify-content: right;
+  padding: 10px;
+}
+
+/* Marque (logo + texte) */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.navbar-brand span {
+  color: #0b6efd;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+/* Navigation principale */
+.navbar a {
+  color: #333;
+  text-decoration: none;
+  margin-left: 1rem;
+  font-weight: 500;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  border-bottom: 2px solid transparent;
+}
+
+.navbar a:hover,
+.navbar a:focus {
+  color: #0b6efd;
+  border-bottom: 2px solid #0b6efd;
+}
+
+/* Bouton burger (mobile) */
+.navbar-toggler {
+  border: none;
+  outline: none;
+}
+
+/* Pour que le menu s’aligne bien sur mobile */
+@media (max-width: 992px) {
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .navbar a {
+    display: block;
+    margin: 0.5rem 0;
+  }
+
+  .navbar-brand {
+    flex: 1 1 100%;
+    justify-content: center;
+    margin-bottom: 0.5rem;
+  }
+
+  .navbar img {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+/* Optionnel : effet sticky + ombre légère */
+.sticky-top {
+  position: sticky;
+  top: 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+.photo{
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
